@@ -1,1 +1,11 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+# [span_3](start_span)Load dataset with tab separator and no header[span_3](end_span)
+df = pd.read_csv('emvic.data', sep='\t', header=None)
+
+# [span_4](start_span)Basic column naming (User ID is the first column)[span_4](end_span)
+df.columns = ['user_id', 'x_left', 'y_left', 'x_right', 'y_right', 'x_target', 'y_target']
+print(df.head())
 
